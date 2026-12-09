@@ -1,3 +1,5 @@
 ## Hi there 👋
 ### I own C
-![C](https://shields.io)
+### Мои навыки
+<img src="https://jsdelivr.net" width="50" height="50" alt="C logo" />
+
